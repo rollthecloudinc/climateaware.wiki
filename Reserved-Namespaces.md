@@ -1,20 +1,20 @@
 # Domains
 
-solid-*
+## solid-*
 
 * prod: solid-*.climateaware.eco
 * dev: solid-*.climateaware-dev.eco
 
 Reserved for official RTC solids.
 
-sso
+## sso
 
 * prod: sso.climateaware.eco
 * dev: sso.climateaware-dev.eco
 
 Reserved for single sign on service.
 
-db
+## db
 
 db & regions ie. us-east-1, norway-east, etc.
 
@@ -23,7 +23,7 @@ db & regions ie. us-east-1, norway-east, etc.
 
 Reserved for climate aware database.
 
-proxy
+## proxy
 
 * prod: proxy.climateaware.eco
 * dev: proxy.climateaware-dev.eco
