@@ -29,3 +29,10 @@ Reserved for climate aware database.
 * dev: proxy.climateaware-dev.eco
 
 Reserved for climate aware proxy.
+
+## search
+
+* prod: search.climateaware.eco
+* dev: search.climateaware-dev.eco
+
+Reserved for dedicated aws opensearch cluster.
