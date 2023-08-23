@@ -14,6 +14,8 @@ sso
 
 Reserved for single sign on service.
 
+db
+
 db & regions ie. us-east-1, norway-east, etc.
 
 * prod: db.climateaware.eco
